@@ -27,7 +27,6 @@ env.bak/
 venv.bak/
 .env
 .flaskenv
-*.pkl
 *.joblib
 .ipynb_checkpoints
 .vscode/
